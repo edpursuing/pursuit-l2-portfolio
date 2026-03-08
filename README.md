@@ -8,7 +8,7 @@ My background spans software development, physical construction (licensed NYC ho
 
 ## Projects
 
-### 1. 🟢 OpenCourier
+### 1. OpenCourier
 **Developer-first messaging infrastructure with a Pull Inbox model**
 
 A messaging platform built for developers who don't want the overhead of webhook infrastructure. OpenCourier introduces a Pull Inbox model — consumers poll for messages via GET rather than standing up persistent webhook listeners. Includes a Billing Intelligence Dashboard for usage visibility.
@@ -20,7 +20,7 @@ A messaging platform built for developers who don't want the overhead of webhook
 
 ---
 
-### 2. 🌱 CarbonLens
+### 2. CarbonLens
 **Digital MRV tool for solar farm operators seeking carbon credit documentation**
 
 CarbonLens is a Measurement, Reporting, and Verification (MRV) platform that helps solar operators document and report carbon credit eligibility. Built around real emissions data pipelines chaining EIA, EPA eGRID, USPVDB, and Berkeley Lab sources — moving beyond flat annual averages toward hourly marginal displacement calculations.
